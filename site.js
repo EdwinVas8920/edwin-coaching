@@ -12,7 +12,7 @@
  */
 const SITE_LINKS = {
   apply: "https://form.typeform.com/to/Kw2VQTml",
-  waitlist: "https://form.typeform.com/to/Kw2VQTml",
+  waitlist: "https://form.typeform.com/to/eKyuVnz7",
   instagram: "https://instagram.com/edwinvasquez_bhd",
 };
 
